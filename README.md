@@ -4,9 +4,10 @@ A **React + TypeScript + Vite** onboarding flow for Glaido — an AI-powered spe
 
 ## Screenshots
 
-| Plan Selection                    | Customization                                             | Checkout                              |
-| --------------------------------- | --------------------------------------------------------- | ------------------------------------- |
-| Step 1 of 3 — pick a pricing tier | Step 2 of 3 — configure language packs, API level & usage | Step 3 of 3 — payment & order summary |
+| Plan Selection                                                                                                                          | Customization                                                                                                                              | Checkout                                                                                                                         |
+| --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| ![Plan Selection](C:/Users/USER/.gemini/antigravity/brain/4e665597-9671-4224-ae5d-1409fa02e5af/page_1_plan_selection_1772382444026.png) | ![Customization](C:/Users/USER/.gemini/antigravity/brain/4e665597-9671-4224-ae5d-1409fa02e5af/page_2_customization_full_1772382506920.png) | ![Checkout](C:/Users/USER/.gemini/antigravity/brain/4e665597-9671-4224-ae5d-1409fa02e5af/page_3_checkout_full_1772382589347.png) |
+| Step 1 of 3 — pick a pricing tier                                                                                                       | Step 2 of 3 — configure language packs, API level & usage                                                                                  | Step 3 of 3 — payment & order summary                                                                                            |
 
 ## Tech Stack
 
